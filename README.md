@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/5172e5c3-15d5-44c4-9d51-ce9e1bd40319
+
 # Hands-Free Tetris
 
 Play Tetris with your voice. Say **left**, **right**, **rotate**, **down**, **drop** or **swap** and the game reacts. The speech recognition is a small neural network we trained ourselves on our own recordings, no external speech API.
