@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.DS_Store
+data/
+*.mp4
+*.mov
+models/*_backup.keras
